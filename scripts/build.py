@@ -212,10 +212,13 @@ def pick_source(entry) -> str:
 
 def parse_published(entry) -> str:
     """
-    published(문자열)가 있으면 그대로 쓰되, 비면 공백 반환.
-    추후 필요하면 datetime 파싱해 KST 포맷으로 바꿀 수 있음.
+    RSS의 발행 시각(UTC)을 한국 시간 'M월 D일 HH:MM' 으로 변환. 실패하면 원문 그대로.
     """
-    return entry.get("published", "") or ""
+    t = entry.get("published_parsed")
+    if not t:
+        return entry.get("published", "") or ""
+    d = datetime(*t[:6], tzinfo=timezone.utc).astimezone(KST)
+    return f"{d.month}월 {d.day}일 {d:%H:%M}"
 
 def pick_thumbnail(entry, cache_key: str) -> str:
     """
@@ -263,6 +266,7 @@ for entry in feed.entries[:CARDS_LIMIT]:
     published = parse_published(entry)
     source    = pick_source(entry)
     thumb     = pick_thumbnail(entry, cache_key=today_iso)
+    title     = title.removesuffix(f" - {source}")  # 제목 끝의 매체명 중복 제거
 
     cards.append({
         "title": title,
