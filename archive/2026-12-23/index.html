@@ -86,6 +86,14 @@
     .news-card-body .meta{margin-top:8px;color:#9ca3af;font-size:12px}
 
     /* 네이버 기사 섹션 */
+    .feed-item{grid-column:span 12;display:flex;gap:14px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+    @media(min-width:820px){.feed-item{grid-column:span 6}}
+    .feed-item:hover{border-color:var(--accent)}
+    .feed-num{color:var(--accent);font-weight:800;font-size:17px;line-height:1.5;min-width:24px}
+    .feed-item h3{margin:0 0 6px;font-size:15.5px;line-height:1.5}
+    .feed-item h3 a{color:var(--text)}
+    .feed-meta{font-size:12px;color:var(--muted)}
+    .feed-meta b{color:var(--accent)}
     .naver-section{background:var(--card);border-radius:16px;padding:32px;margin-top:8px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
     .naver-featured{border-bottom:1px solid var(--border);padding-bottom:28px;margin-bottom:24px}
     .naver-featured .badge{display:inline-block;background:#03c75a;color:#fff;font-size:11px;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.05em;margin-bottom:14px}
@@ -201,103 +209,83 @@
   </div>
   <section class="news-grid">
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">매일경제</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SEVzckNpWEdGbUVFdWt0eWowcElEajN4dGozcVI5eEUwdU9MZk1mWjI0VndBdjlHdUlwT2QtTmVFekdBSVNqbzd3bzgxR0txQ2c?oc=5" target="_blank" rel="noopener">“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽 - 매일경제</a></h3>
-        <p class="desc">“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽 매일경제</p>
-        <div class="meta">Tue, 22 Dec 2026 12:32:36 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">01</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0SEVzckNpWEdGbUVFdWt0eWowcElEajN4dGozcVI5eEUwdU9MZk1mWjI0VndBdjlHdUlwT2QtTmVFekdBSVNqbzd3bzgxR0txQ2c?oc=5" target="_blank" rel="noopener">“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽</a></h3>
+        <div class="feed-meta"><b>매일경제</b> &middot; 12월 22일 21:32</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">조선일보</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPblJvc1JPM09Ga2tsdGVKUGoxbGRERmltckx2eTloaGF5cXZiV2s0Mi1UTWtIVlFiU3NNYW43Z0htNkkxZWRGMFE5S1cxT1E3eHhjMFlFUlRoREFUZW5teEpjcFZGSWVnY0h1TVlhR0hlWGphbVJKZlZ0dWNvM0Q5aUZPcw?oc=5" target="_blank" rel="noopener">수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다 - 조선일보</a></h3>
-        <p class="desc">수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다 조선일보</p>
-        <div class="meta">Tue, 22 Dec 2026 15:43:00 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">02</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ITWtvLWZoSm5yaElWRmU3dFBGUGpxOTN6NlAyNTNNdFZoUGsyWFl6bWJGd3Q3QTRITVdpUUQtZ3RrTGFSNVQ3NFBmaXVteXRUU3JicExnUW5qZw?oc=5" target="_blank" rel="noopener">&#39;우리가 몰랐던 AI가 따로 있었다?&#39;…빅테크의 복잡한 속내</a></h3>
+        <div class="feed-meta"><b>한국경제</b> &middot; 12월 23일 07:00</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">한국경제</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xS2UxNzVHbWh1bUZvSExXM0FBRjdfWW9FUDRxRHc5Mlg5bktJUkhYOFo0Si1aRmQyMXBzOVkzNTJFVlcwRFNBUjM0OFdGSDVuRmRzN3NPbVJwUQ?oc=5" target="_blank" rel="noopener">&#34;수년간 만든 제품, 오픈AI가 죽였다&#34;…스타트업 덮친 &#39;AI 공포&#39; - 한국경제</a></h3>
-        <p class="desc">&#34;수년간 만든 제품, 오픈AI가 죽였다&#34;…스타트업 덮친 &#39;AI 공포&#39; 한국경제</p>
-        <div class="meta">Wed, 23 Dec 2026 05:10:43 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">03</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4T0pJQ1EzN2lVbjNSLUlZNmZSdTRPdmJEMlFzUzc1UjNhYVc3Y1lYd3FXNE1LeHU5ZERYLV9JeHFVTE4zSU9CVU16UE5Cdw?oc=5" target="_blank" rel="noopener">카카오, 카나나 상담 매니저에 &#39;오픈AI&#39; 두뇌 더한다</a></h3>
+        <div class="feed-meta"><b>전자신문</b> &middot; 12월 23일 16:00</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">MBC 뉴스</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9qMWhuaXU1TS1qejlER2lXcmxpdDVTT2poTWFwYkEwTVVWSXFmSHRwUXFhc1dlZWZYa2JBcWZ6YlFQNlJ1dmdDUVZ3cGpQSkhoUzhyRU83T0xrTUd0eVhhOFZlRVpLSTZzY3NIZHhuLW5SSkQ0ZXVick1R0gF6QVVfeXFMTzlCSl9IVnRlOGh6MmFDbEc3dDZGb1BNNzhCMmx2YkliYVc2c2k3Q1JHS0pUdUNQcnNDazd0YkI3cWFINDlLLTBlVkp5QWgyLWNpaXZDbndnbFZiTXMteUtLV0oxMkJiYW02WnV1cjMzUXNXSV9vSV9SZGc?oc=5" target="_blank" rel="noopener">일 시켰더니 &#39;딸&#39; 만들고 결혼식‥통제 벗어난 AI - MBC 뉴스</a></h3>
-        <p class="desc">일 시켰더니 &#39;딸&#39; 만들고 결혼식‥통제 벗어난 AI MBC 뉴스</p>
-        <div class="meta">Tue, 22 Dec 2026 11:28:03 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">04</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ON0wyWEdOS1EwMGlrVnVDSVdGWWEtRjd0Q0tPLUtmekFTNExhalBLNS1wQTVIcWtGam1MVzFlYVZXa0NJdjZfbjJZRVVUUQ?oc=5" target="_blank" rel="noopener">정부, &#39;모두의 AI 성장사다리&#39; 접점 늘린다…스마트폰 바이브코딩도 지원</a></h3>
+        <div class="feed-meta"><b>전자신문</b> &middot; 12월 23일 14:20</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">지디넷코리아</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaU4wUHVoM1VpY1FjVDFnQlB3TThXMmRnY25KR0RfM0xicDJVREdYMlVHRm5SWTdMczJjNlppMWlKckQxdUJrOEtUWTUtMEhKWVJ1N2FB?oc=5" target="_blank" rel="noopener">&#39;결제창이 사라진다&#39;…국내 PG, AI에이전트 인프라 전환 시험대 - 지디넷코리아</a></h3>
-        <p class="desc">&#39;결제창이 사라진다&#39;…국내 PG, AI에이전트 인프라 전환 시험대 지디넷코리아</p>
-        <div class="meta">Wed, 23 Dec 2026 06:05:59 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">05</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCN0RObHVxTGlnQXZEeWFRU2dMcEk4QWJ4djIwbTBvN3JxSGt0bHVzb2RfVnRLMU9VSUpNVU9Gcnh0Rm5XS2txZ3VlWFhhZw?oc=5" target="_blank" rel="noopener">&#39;모두의 AI&#39; 초반 난항 … 일주일 만에 이용자 뚝</a></h3>
+        <div class="feed-meta"><b>매일경제</b> &middot; 12월 22일 17:24</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">조선일보</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOTW1ZUnpEbnJGUFRYaFVabndsWGxqR1lmRXNkMktCVGhDbHMzR1E1RDhteTVEcXBjcTZibUJySGNESUxGWkc4TkExdDUxb3FSaTdxcWtMenAzQnl4dGM1eDRLWVJscnI5enhudkkxM0RvYnhQZ25zWG5WSzlVcW5meVA4OA?oc=5" target="_blank" rel="noopener">사소한 오류에 ‘폭주’하는 AI 에이전트…신상 털기까지 나섰다 - 조선일보</a></h3>
-        <p class="desc">사소한 오류에 ‘폭주’하는 AI 에이전트…신상 털기까지 나섰다 조선일보</p>
-        <div class="meta">Wed, 23 Dec 2026 01:17:00 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">06</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9laU40UjlabzJrVkRncUctcC1PSGVNdHZUcWU1RUNtbVdOSnBwUWtMQ3F0V1RTdXQ2VG9ZeEY5YjRib3gwTVBFZVBXUUZhdUhCeGhvaDc4WVFVOFNGSTVzUzg2bkVqcXFQX0E?oc=5" target="_blank" rel="noopener">4개월간 국민이 개발한 AI 서비스 2.5만개… ‘모두의 AI’도 순항</a></h3>
+        <div class="feed-meta"><b>천지일보</b> &middot; 12월 23일 15:59</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">연합뉴스</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjcHJ6aHdpVS1wcUJfX3R5aGJlem1KQ1NOTm5WbTFELWNIdm9iRjlSTjBBUXc2VnVCVXdQNzlwZ09TMkhVTFFEaDNvQmJjMVVDbGRkempidHlEQ1nSAWBBVV95cUxQb1UzV0hhd3dfVGJmM3JzdFhVUEVuaEhmaEhNZ0xBaDFQYzYwYlJkRlhSWDlCTW1TNk9lcS1OLXczaXVjSTkzTjNEck5oWTBDQWd2VWk0Rk1VTXpQTTgtbVc?oc=5" target="_blank" rel="noopener">&#34;출판사 23%, &#39;AI 학습용 의심&#39; 대량 도서 주문 요청 받아&#34; - 연합뉴스</a></h3>
-        <p class="desc">&#34;출판사 23%, &#39;AI 학습용 의심&#39; 대량 도서 주문 요청 받아&#34; 연합뉴스</p>
-        <div class="meta">Wed, 23 Dec 2026 05:51:51 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">07</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wY3NjZ29HME5WSEZPV0RLS0JkQ1Zwd2p3S2l1cm9oblphR2MyOGxET1ZsVC1xNGpjdmEzTzJvWExnb1hGamFtUFZsZmJtcGV2Nmd0SENvYkxRTTA?oc=5" target="_blank" rel="noopener">서울 야간경제 활성화·AI채용 공정성확보 조례 등 시의회 통과</a></h3>
+        <div class="feed-meta"><b>KBS 뉴스</b> &middot; 12월 23일 15:47</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">KBS 뉴스</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQcUhQRFZzMUZodzBqNEc2XzV4XzdwaTFIUC1HZG9QS0JFb09KME5GMkhtaWdENTh0QXd1MWladll0aUY0eEh4Ql9xZ1psQ1FTNUdfZHJWTHVXUGs?oc=5" target="_blank" rel="noopener">“국내 출판사 최소 20곳 이상 AI 학습용 도서 대량 공급 추정” - KBS 뉴스</a></h3>
-        <p class="desc">“국내 출판사 최소 20곳 이상 AI 학습용 도서 대량 공급 추정” KBS 뉴스</p>
-        <div class="meta">Wed, 23 Dec 2026 06:10:00 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">08</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE85X3lORWlPRjJGX21INDgwUlJMWS1hb2djYXhYNEcyMG1od0M5aFM2dERMUUpadzhDZk5XX0oyel9sdEx4UW81VHFCZ3JhbG5sTUVHWmNkYjM0QzdnRktUWkwybUNGTFJmaDZvTTBn0gFzQVVfeXFMTWIwRVYxTmZwS2wzaTRSX3BvaG9YTjlZejZ3YnhwUGFJVUpCS0RJNjVmRUt0WERlN0ZJZ3VDVENrZ1JsSlZiZnlpRFpqSEpfc3VMNGhaVGpXZnNOaW84b3lyUWprUlBVcEt5UFNXUmJvU3o5dw?oc=5" target="_blank" rel="noopener">출판사 4곳 중 1곳, &#39;AI 학습용 의심&#39; 대량 주문 받았다</a></h3>
+        <div class="feed-meta"><b>한국일보</b> &middot; 12월 23일 16:00</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">한겨레</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hMnNMMVdVWXFzMXlMdEpaQnI1R0hseTJud3hURFpPdldVclYzSmJpaW56YXRyalRSRlpuVDBQU1czTVpROG5QZ0hIWHFUX0tPVGhjazFTbU52VFVydlpGU3ZFZw?oc=5" target="_blank" rel="noopener">웅진북센 ‘AI 학습용 책 해외 공급’에…출판계 “깊은 유감” - 한겨레</a></h3>
-        <p class="desc">웅진북센 ‘AI 학습용 책 해외 공급’에…출판계 “깊은 유감” 한겨레</p>
-        <div class="meta">Mon, 21 Dec 2026 07:02:00 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">09</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjcHJ6aHdpVS1wcUJfX3R5aGJlem1KQ1NOTm5WbTFELWNIdm9iRjlSTjBBUXc2VnVCVXdQNzlwZ09TMkhVTFFEaDNvQmJjMVVDbGRkempidHlEQ1nSAWBBVV95cUxQb1UzV0hhd3dfVGJmM3JzdFhVUEVuaEhmaEhNZ0xBaDFQYzYwYlJkRlhSWDlCTW1TNk9lcS1OLXczaXVjSTkzTjNEck5oWTBDQWd2VWk0Rk1VTXpQTTgtbVc?oc=5" target="_blank" rel="noopener">&#34;출판사 23%, &#39;AI 학습용 의심&#39; 대량 도서 주문 요청 받아&#34;</a></h3>
+        <div class="feed-meta"><b>연합뉴스</b> &middot; 12월 23일 14:51</div>
       </div>
     </article>
     
-    <article class="news-card">
-      <img src="/assets/images/ai-news-img1.png" alt="AI News" class="news-card-img">
-      <div class="news-card-body">
-        <div class="kicker">연합뉴스</div>
-        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QNFZ3blpDNUktbzRjVWpIS2prcVp4Y2NjUmtzd3pCcFlaWTJ5SDBYUG1hb3REbWZxc2xHSkd2ZUw0OFRFRTY5TW9IdEEtbHI3dzVfVU5mS1d5WXfSAWBBVV95cUxOXzNBRWpMRnN3eS1qQkhIZHR5YTh1bUZDZTBFVm9BMWk0LTVtTGROa19nYWFuU0Z3TnY4RDFJOTlBUGdGb0h3cGdKU2F3Q3ZJdDBDaUktUnhXN1J5ZHg4aXU?oc=5" target="_blank" rel="noopener">[테크스냅] 카카오, 내년 우수 광고대행사 17곳 선정…AI 교육 지원 - 연합뉴스</a></h3>
-        <p class="desc">[테크스냅] 카카오, 내년 우수 광고대행사 17곳 선정…AI 교육 지원 연합뉴스</p>
-        <div class="meta">Wed, 23 Dec 2026 06:30:40 GMT</div>
+    <article class="feed-item">
+      <span class="feed-num">10</span>
+      <div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hMnNMMVdVWXFzMXlMdEpaQnI1R0hseTJud3hURFpPdldVclYzSmJpaW56YXRyalRSRlpuVDBQU1czTVpROG5QZ0hIWHFUX0tPVGhjazFTbU52VFVydlpGU3ZFZw?oc=5" target="_blank" rel="noopener">웅진북센 ‘AI 학습용 책 해외 공급’에…출판계 “깊은 유감”</a></h3>
+        <div class="feed-meta"><b>한겨레</b> &middot; 12월 21일 16:02</div>
       </div>
     </article>
     
